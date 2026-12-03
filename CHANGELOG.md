@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.1](https://github.com/frederico-kluser/english-project/compare/v0.2.0...v0.2.1) (2026-12-03)
+
+
+### Documentation
+
+* **roadmap:** record the BYOK migration and 0.2.0 operations ([#28](https://github.com/frederico-kluser/english-project/issues/28)) ([4f558a3](https://github.com/frederico-kluser/english-project/commit/4f558a35ccb7aec6e747652c7c1a1afa18ca81d1))
+
 ## [0.2.0](https://github.com/frederico-kluser/english-project/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 
